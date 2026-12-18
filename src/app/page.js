@@ -26,7 +26,7 @@ export default function Home() {
               </h2>
             </div>
             <a href={PROJECTS_URL} className={styles.textLink}>
-              All 16 projects
+              Browse all projects
               <span aria-hidden="true">↗</span>
             </a>
           </div>
