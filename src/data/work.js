@@ -1,27 +1,44 @@
 import { MAIN_SITE, PROJECTS_URL } from './site';
 
-// The exhibits hung in the corridor and listed below it. Case studies live on
-// explosion.fun; this site only pitches them and links out.
 export const FLAGSHIP = {
-  id: 'auto-apply',
-  title: 'Auto-Apply',
-  category: 'Agentic AI',
+  id: 'formmatic',
+  title: 'Formmatic',
+  category: 'Browser automation',
   art: 'autoApply',
   tone: 'amber',
-  pitch:
-    'A local-first agent that applies to jobs overnight, and knows when not to. Every answer carries a confidence score, and it only submits when it can prove it should.',
-  principle: 'The model never drives the browser and never decides to submit. It only answers questions.',
+  pitch: 'Formmatic fills browser forms from local records and verified answers. The agent handles the questions that remain.',
+  principle: 'A form only passes if every field matches, including the ones that should stay blank.',
   stats: [
-    { value: '21.7k', label: 'lines of Python' },
-    { value: '724', label: 'tests' },
-    { value: '4', label: 'ATS platforms' },
-    { value: '0 B', label: 'of profile data leave the machine' },
+    { value: '17/18', label: 'Qwen 4 alone' },
+    { value: '18/18', label: 'With Formmatic' },
+    { value: '53.01s', label: 'Time alone' },
+    { value: '45.78s', label: 'Time with tool' },
   ],
-  links: [{ label: 'Read the case study', href: `${PROJECTS_URL}auto-apply/` }],
-  note: 'Private repo · walkthrough on request',
+  links: [{ label: 'See benchmark', href: 'https://github.com/reuben-roy/formmatic#browser-benchmark' }],
+  note: '18 synthetic forms · One run per setup',
 };
 
 export const EXHIBITS = [
+  {
+    id: 'agent-ready',
+    title: 'Agent Ready',
+    category: 'Developer tools',
+    art: 'server',
+    tone: 'mint',
+    pitch: 'Set up repeatable checks for a repository and prove they can catch a mistake.',
+    proof: ['Test behavior that users rely on', 'Introduce a deliberate regression and verify the failure'],
+    links: [{ label: 'Explore checks', href: 'https://agent-ready.explosion.fun/' }],
+  },
+  {
+    id: 'job-applicator',
+    title: 'Job Applicator',
+    category: 'macOS',
+    art: 'mailbox',
+    tone: 'blue',
+    pitch: 'A Mac app that fills job applications on Greenhouse and Ashby.',
+    proof: ['Measured model calls per application', 'Investigated stalled batches and on-device response time'],
+    links: [{ label: 'Read the performance study', href: `${MAIN_SITE}/blog/post/making-job-applicator-faster/` }],
+  },
   {
     id: 'greatness',
     title: 'Greatness',
@@ -83,5 +100,15 @@ export const EXHIBITS = [
       'Nine guided tours driven by DOM overlays',
     ],
     links: [{ label: 'View repository', href: 'https://github.com/reuben-roy/blistering-barnacles' }],
+  },
+  {
+    id: 'auto-apply',
+    title: 'Auto-Apply',
+    category: 'Case study',
+    art: 'autoApply',
+    tone: 'amber',
+    pitch: 'An earlier job application agent that uses confidence scores to decide when a person should review a form.',
+    proof: ['Reads application schemas', 'Separates answer generation from submission decisions'],
+    links: [{ label: 'Read the case study', href: `${PROJECTS_URL}auto-apply/` }],
   },
 ];

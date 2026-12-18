@@ -150,8 +150,7 @@ function ActivityFrame() {
       </p>
       <h2 className={styles.exhibitTitle}>Shipping, most days.</h2>
       <p className={styles.pitch}>
-        Sixteen projects and counting: agents, data toys, native apps, and the tooling that keeps
-        this site and CV up to date on their own.
+        Explore the full archive of agents, data projects, native apps and developer tools.
       </p>
       <GithubMatrix />
       <div className={styles.exhibitFoot}>
@@ -209,7 +208,7 @@ const STATIONS = [
     id: 'doors',
     chapter: 'Doors',
     doors: [
-      { id: 'work', label: 'All work', blurb: '16 projects', href: PROJECTS_URL },
+      { id: 'work', label: 'All work', blurb: 'Full archive', href: PROJECTS_URL },
       { id: 'career', label: 'Career', blurb: 'Roles & toolkit', href: '/career' },
       { id: 'writing', label: 'Writing', blurb: 'Essays & reviews', href: BLOG_URL },
       { id: 'about', label: 'About', blurb: 'The story', href: ABOUT_URL },

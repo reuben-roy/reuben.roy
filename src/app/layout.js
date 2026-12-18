@@ -31,7 +31,7 @@ export const metadata = {
     template: '%s — Reuben Roy',
   },
   description:
-    'Reuben Roy is a generalist software engineer building agentic systems, data products, and native apps.',
+    'Play through Reuben Roy’s portfolio, featuring Formmatic, Agent Ready and Job Applicator.',
   applicationName: 'Reuben Roy',
   authors: [{ name: 'Reuben Roy', url: MAIN_SITE }],
   creator: 'Reuben Roy',
